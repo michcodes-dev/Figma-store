@@ -51,9 +51,13 @@ body{
     font-weight: 600;
 }
 
-.hero-image img{
+.hero-mobile{
     width: 100%;
     display: block;
+}
+
+.hero-desktop{
+    display: none;
 }
 
 .hero-content{
